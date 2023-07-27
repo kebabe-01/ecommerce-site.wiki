@@ -1,0 +1,1 @@
+![](https://github.com/kebabe-01/ecommerce-site/blob/main/Flow%20charts.jpeghttps://github.com/kebabe-01/ecommerce-site/blob/main/Flow%20charts.jpeg)
